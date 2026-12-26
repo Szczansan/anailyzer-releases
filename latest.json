@@ -9,15 +9,15 @@
     "latest_engine_version": "2.0.2",
     "macos_arm64": {
       "url": "https://github.com/Szczansan/anailyzer-releases/releases/download/engine-v2.0.2/Anailyzer-2.0.2-Mac-AppleSilicon.dmg",
-      "sha256": "78812bc2d6f6c785f0d089dcadab5a474377fdff580505d0bdb3850f30da93b5"
+      "sha256": "bba0e1117cb64d3492cbe4038c70f44f5dadd0bf15163e783f12173de2bb8d51"
     },
     "macos_x86_64": {
       "url": "https://github.com/Szczansan/anailyzer-releases/releases/download/engine-v2.0.2/Anailyzer-2.0.2-Mac-Intel.dmg",
-      "sha256": "4f7fe980af5c756fca2baf770d34f1faac9f13c07bd449f2b3c3634ea98b319d"
+      "sha256": "b395aae56b41923a223883323cc22051c224c4c5919c99d9ca9792207e7e8716"
     },
     "windows_x64": {
       "url": "https://github.com/Szczansan/anailyzer-releases/releases/download/engine-v2.0.2/Anailyzer-2.0.2-Windows-Setup.exe",
-      "sha256": "fd537a271bc37f5269a8ba88f6b466c4da92d456bfabe7df09f8cb4a8cf2f5b8"
+      "sha256": ""
     }
   }
 }
